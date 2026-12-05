@@ -30,7 +30,7 @@ jobs:
           envsubst < stage-my/00-netplan/files/01-wifi.yaml.template > stage-my/00-netplan/files/01-wifi.yaml
 
       - name: Generate Raspberry Pi OS
-        uses: usimd/pi-gen-action@9d85658bf0f4598a560b8286a5f9154afc69b154 # v2.0.0
+        uses: usimd/pi-gen-action@563dc176d42d631b9c36d0e5bf00c90f23e99bc5 # v2.0.1
         id: build
         with:
           # Compression to apply on final image (either "none", "zip", "xz" or "gz").
