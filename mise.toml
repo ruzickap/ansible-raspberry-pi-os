@@ -1,5 +1,5 @@
 [tools]
-ansible = "15.0.0"
+ansible = "15.1.0"
 fnox = "1.50.0"
 
 [tasks.run]
