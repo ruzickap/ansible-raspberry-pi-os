@@ -1,6 +1,6 @@
 [tools]
 ansible = "15.1.0"
-fnox = "1.51.0"
+fnox = "1.52.0"
 
 [tasks.run]
 description = "Run Ansible playbook"
